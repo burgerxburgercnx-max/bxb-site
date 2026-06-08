@@ -1,0 +1,169 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Burger Chiang Mai — Burger × Burger | Smash Burgers at Tha Phae Gate</title>
+<meta name="description" content="Burger × Burger in Chiang Mai — smash burgers made fresh by order near Tha Phae Gate, Old City. Open daily 11:00–22:00. Order online or via LINE." />
+<link rel="canonical" href="https://burgerxburger.netlify.app/burger-chiang-mai/" />
+<link rel="icon" type="image/png" href="../assets/logo-circle.png" />
+
+<meta property="og:title" content="Burger Chiang Mai — Burger × Burger" />
+<meta property="og:description" content="Smash burgers made fresh by order near Tha Phae Gate, Chiang Mai. Open daily 11:00–22:00." />
+<meta property="og:image" content="https://burgerxburger.netlify.app/img/home-hero.png" />
+<meta property="og:url" content="https://burgerxburger.netlify.app/burger-chiang-mai/" />
+<meta property="og:type" content="website" />
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Restaurant",
+  "name": "Burger × Burger Chiang Mai",
+  "image": "https://burgerxburger.netlify.app/img/home-hero.png",
+  "url": "https://burgerxburger.netlify.app",
+  "telephone": "+66811278841",
+  "servesCuisine": "American",
+  "priceRange": "$$",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "69 Kodchasan Rd.",
+    "addressLocality": "Mueang Chiang Mai",
+    "addressRegion": "Chiang Mai",
+    "addressCountry": "TH"
+  },
+  "geo": {
+    "@type": "GeoCoordinates",
+    "latitude": 18.7883,
+    "longitude": 98.9917
+  },
+  "openingHoursSpecification": {
+    "@type": "OpeningHoursSpecification",
+    "dayOfWeek": ["Monday","Tuesday","Wednesday","Thursday","Friday","Saturday","Sunday"],
+    "opens": "11:00",
+    "closes": "22:00"
+  },
+  "hasMap": "https://maps.app.goo.gl/Cg1cpncESCWDbWZQ6",
+  "aggregateRating": {
+    "@type": "AggregateRating",
+    "ratingValue": "5",
+    "reviewCount": "7"
+  }
+}
+</script>
+
+<style>
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+  @import url("https://fonts.googleapis.com/css2?family=Archivo:wght@400;700;900&display=swap");
+  body { background: #2E170E; color: #EFE7D6; font-family: "Archivo", system-ui, sans-serif; line-height: 1.6; }
+  a { color: inherit; }
+  .nav { display: flex; justify-content: space-between; align-items: center; padding: 20px 24px; border-bottom: 1px solid rgba(255,234,200,0.1); }
+  .nav__logo { font-weight: 900; font-size: 18px; color: #FFB810; text-decoration: none; letter-spacing: -0.5px; }
+  .nav__cta { background: #EB3420; color: #fff; padding: 10px 20px; border-radius: 999px; font-weight: 700; font-size: 14px; text-decoration: none; }
+  .nav__cta:hover { background: #C72514; }
+  .hero { padding: 64px 24px 56px; max-width: 760px; margin: 0 auto; }
+  .eyebrow { font-size: 12px; font-weight: 700; letter-spacing: 2px; text-transform: uppercase; color: #FFB810; display: block; margin-bottom: 16px; }
+  h1 { font-size: clamp(36px, 7vw, 72px); font-weight: 900; line-height: 1.05; color: #EFE7D6; margin-bottom: 20px; }
+  h1 span { color: #FFB810; }
+  .lead { font-size: 18px; color: #B8A892; max-width: 560px; margin-bottom: 36px; }
+  .ctas { display: flex; gap: 12px; flex-wrap: wrap; }
+  .btn { display: inline-block; padding: 14px 28px; border-radius: 999px; font-weight: 700; font-size: 15px; text-decoration: none; }
+  .btn--red { background: #EB3420; color: #fff; }
+  .btn--red:hover { background: #C72514; }
+  .btn--outline { border: 2px solid rgba(239,231,214,0.3); color: #EFE7D6; }
+  .btn--outline:hover { border-color: #EFE7D6; }
+  .info { background: rgba(255,255,255,0.05); border-radius: 16px; padding: 32px; max-width: 760px; margin: 0 auto 48px; }
+  .info h2 { font-size: 22px; font-weight: 700; margin-bottom: 20px; color: #FFB810; }
+  .info-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
+  @media (max-width: 520px) { .info-grid { grid-template-columns: 1fr; } }
+  .info-item { display: flex; flex-direction: column; gap: 4px; }
+  .info-item__label { font-size: 11px; font-weight: 700; letter-spacing: 1.5px; text-transform: uppercase; color: #B8A892; }
+  .info-item__value { font-size: 16px; color: #EFE7D6; }
+  .reviews { max-width: 760px; margin: 0 auto 48px; padding: 0 24px; }
+  .reviews h2 { font-size: 22px; font-weight: 700; margin-bottom: 20px; }
+  .review { background: rgba(255,255,255,0.05); border-radius: 12px; padding: 20px; margin-bottom: 12px; }
+  .review__stars { color: #FFB810; font-size: 14px; margin-bottom: 8px; }
+  .review__text { font-size: 15px; color: #B8A892; line-height: 1.6; margin-bottom: 10px; }
+  .review__author { font-size: 13px; font-weight: 700; color: #EFE7D6; }
+  .map { max-width: 760px; margin: 0 auto 48px; padding: 0 24px; }
+  .map h2 { font-size: 22px; font-weight: 700; margin-bottom: 16px; }
+  .map iframe { width: 100%; height: 320px; border-radius: 16px; border: none; }
+  .footer { border-top: 1px solid rgba(255,234,200,0.1); padding: 32px 24px; text-align: center; color: #B8A892; font-size: 14px; }
+  .footer a { color: #FFB810; text-decoration: none; }
+  .container { padding-left: 24px; padding-right: 24px; }
+</style>
+</head>
+<body>
+
+<nav class="nav">
+  <a href="/" class="nav__logo">Burger × Burger</a>
+  <a href="https://www.openlink.co/burgerxcnx" target="_blank" rel="noreferrer" class="nav__cta">Order Now</a>
+</nav>
+
+<section class="hero container">
+  <span class="eyebrow">Chiang Mai · Tha Phae Gate</span>
+  <h1>Burger<br/><span>Chiang Mai.</span></h1>
+  <p class="lead">Smash burgers pressed fresh to order — beef, chicken, pork, or veggie. Open every day, Old City.</p>
+  <div class="ctas">
+    <a href="https://www.openlink.co/burgerxcnx" target="_blank" rel="noreferrer" class="btn btn--red">Order Online</a>
+    <a href="https://maps.app.goo.gl/Cg1cpncESCWDbWZQ6" target="_blank" rel="noreferrer" class="btn btn--outline">Get Directions</a>
+  </div>
+</section>
+
+<div class="info container">
+  <h2>Branch Info</h2>
+  <div class="info-grid">
+    <div class="info-item">
+      <span class="info-item__label">Address</span>
+      <span class="info-item__value">69 Kodchasan Rd., Tha Phae Gate, Mueang Chiang Mai</span>
+    </div>
+    <div class="info-item">
+      <span class="info-item__label">Hours</span>
+      <span class="info-item__value">11:00 – 22:00, Open Every Day</span>
+    </div>
+    <div class="info-item">
+      <span class="info-item__label">Phone</span>
+      <span class="info-item__value"><a href="tel:0811278841">081 127 8841</a></span>
+    </div>
+    <div class="info-item">
+      <span class="info-item__label">Parking</span>
+      <span class="info-item__value">Street parking & D.K. parking lot</span>
+    </div>
+  </div>
+</div>
+
+<div class="map container">
+  <h2>Find Us</h2>
+  <iframe
+    src="https://www.google.com/maps?q=69+Kodchasan+Rd+Mueang+Chiang+Mai+Burger+x+Burger&output=embed&z=16"
+    title="Burger X Burger Chiang Mai map"
+    loading="lazy"
+    referrerpolicy="no-referrer-when-downgrade"
+    allowfullscreen
+  ></iframe>
+</div>
+
+<div class="reviews container">
+  <h2>What People Are Saying</h2>
+  <div class="review">
+    <div class="review__stars">★★★★★</div>
+    <p class="review__text">"Burger X Burger does the smash burger right — one of the best I've had. Good salads, veggie burgers, and a wide selection of beef, pork and chicken."</p>
+    <span class="review__author">International George · Tripadvisor</span>
+  </div>
+  <div class="review">
+    <div class="review__stars">★★★★★</div>
+    <p class="review__text">"The service and the burger were really good — juicy, well-made. You can tell the husband-and-wife shop cares."</p>
+    <span class="review__author">Ankit Patel · Google Local Guide, Chiang Mai</span>
+  </div>
+  <div class="review">
+    <div class="review__stars">★★★★★</div>
+    <p class="review__text">"Smash burger and onion rings were delicious. The house sauce — really good, hadn't had anything like it before."</p>
+    <span class="review__author">Nathan Piland · Google Local Guide, Chiang Mai</span>
+  </div>
+</div>
+
+<footer class="footer">
+  <p>© Burger × Burger · <a href="/">Back to main site</a> · <a href="https://line.me/ti/p/Q5bVcjP7pq" target="_blank" rel="noreferrer">LINE</a></p>
+</footer>
+
+</body>
+</html>
